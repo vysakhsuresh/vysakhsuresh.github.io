@@ -88,13 +88,19 @@ h2{font-size:clamp(30px,4vw,44px);line-height:1.05;font-weight:900;letter-spacin
 .l-vm .om i{width:44px;height:1px;background:linear-gradient(90deg,transparent,#c9a227)}.l-vm .om i:last-child{background:linear-gradient(90deg,#c9a227,transparent)}
 .l-vm b{display:block;font-weight:600;font-size:36px;letter-spacing:.07em;margin-top:8px;background:linear-gradient(90deg,#8a6508,#c9971c 35%,#e0b43a 50%,#c9971c 65%,#8a6508);-webkit-background-clip:text;background-clip:text;color:transparent}
 /* apps */
-.apps{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
-.app{display:flex;align-items:center;gap:16px;padding:16px;border-radius:18px;background:#fff;border:1px solid var(--line);transition:.25s}
-.app:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(15,23,42,.08);border-color:#cbd5e1}
-.app img{width:64px;height:64px;border-radius:16px;flex:none;box-shadow:0 6px 14px rgba(15,23,42,.14)}
-.app b{display:block;font-size:17px;letter-spacing:-.01em}
-.app small{display:block;color:var(--muted);font-size:14px}
-.app em{display:inline-block;margin-top:6px;font-style:normal;font-size:12px;font-weight:700;color:#15803d}
+.apps{display:grid;grid-template-columns:repeat(7,1fr);gap:14px}
+.app{position:relative;aspect-ratio:3/4.3;border-radius:20px;overflow:hidden;background:#0f172a;box-shadow:0 14px 30px rgba(15,23,42,.16);transition:.3s;isolation:isolate}
+.app:hover{transform:translateY(-4px);box-shadow:0 24px 44px rgba(15,23,42,.24)}
+.ab{position:absolute;inset:0;background-repeat:no-repeat;transition:transform .6s ease}
+.app:hover .ab{transform:scale(1.06)}
+.ash{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.82)),linear-gradient(115deg,rgba(255,255,255,.22),rgba(255,255,255,0) 38%)}
+.ai{position:absolute;left:12px;top:12px;width:40px;height:40px;border-radius:11px;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,.35),0 0 0 2px rgba(255,255,255,.7)}
+.ai img{width:100%;height:100%;display:block}
+.at{position:absolute;left:14px;right:10px;bottom:14px;color:#fff}
+.at b{display:block;font-size:17px;letter-spacing:-.01em;line-height:1.2}
+.at small{display:block;font-size:12.5px;color:rgba(255,255,255,.8);margin-top:2px}
+@media (max-width:1000px){.apps{grid-template-columns:repeat(4,1fr)}}
+@media (max-width:560px){.apps{grid-template-columns:repeat(2,1fr)}}
 /* books */
 .books{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .book{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#fff;transition:.25s}
@@ -165,13 +171,13 @@ footer a{font-weight:600;color:var(--ink)}
  <div class="head"><div><div class="eyebrow"><i></i>Live on Google Play</div><h2>Android apps</h2><p>Published under Layerbit. Editing tools, screen sharing, money and more.</p></div>
   <a class="more" href="https://play.google.com/store/apps/developer?id=Layerbit" target="_blank" rel="noopener">All apps on Google Play →</a></div>
  <div class="apps">
-  <a class="app" href="https://play.google.com/store/apps/details?id=com.squish.app" target="_blank" rel="noopener"><img src="assets/apps/squish.webp" alt="" width="64" height="64"><span><b>Squish</b><small>Video editor</small><em>Get it on Google Play</em></span></a>
-  <a class="app" href="https://play.google.com/store/apps/details?id=com.layerbit.still" target="_blank" rel="noopener"><img src="assets/apps/still.webp" alt="" width="64" height="64"><span><b>Still</b><small>Photo editor</small><em>Get it on Google Play</em></span></a>
-  <a class="app" href="https://play.google.com/store/apps/details?id=com.layerbit.stave" target="_blank" rel="noopener"><img src="assets/apps/stave.webp" alt="" width="64" height="64"><span><b>Stave</b><small>Audio studio</small><em>Get it on Google Play</em></span></a>
-  <a class="app" href="https://play.google.com/store/apps/details?id=com.layerbit.layerlink" target="_blank" rel="noopener"><img src="assets/apps/layerlink.svg" alt="" width="64" height="64"><span><b>LayerLink</b><small>Screen mirroring to any browser</small><em>Get it on Google Play</em></span></a>
-  <a class="app" href="https://play.google.com/store/apps/details?id=com.layerbit.penny" target="_blank" rel="noopener"><img src="assets/apps/penny.webp" alt="" width="64" height="64"><span><b>Penny</b><small>Budget &amp; expenses</small><em>Get it on Google Play</em></span></a>
-  <a class="app" href="https://play.google.com/store/apps/details?id=com.layerbit.iporadar" target="_blank" rel="noopener"><img src="assets/apps/iporadar.webp" alt="" width="64" height="64"><span><b>IPO Radar</b><small>Indian IPO tracker</small><em>Get it on Google Play</em></span></a>
-  <a class="app" href="https://play.google.com/store/apps/details?id=com.kshana.app" target="_blank" rel="noopener"><img src="assets/apps/kshana.svg" alt="" width="64" height="64"><span><b>Kshana</b><small>Your day, plainly</small><em>Get it on Google Play</em></span></a>
+  <a class="app" href="https://play.google.com/store/apps/details?id=com.squish.app" target="_blank" rel="noopener"><span class="ab" style="background-image:url(assets/apps/squish-lg.webp);background-position:50% 46%;background-size:210%"></span><span class="ash"></span><span class="ai"><img src="assets/apps/squish-lg.webp" alt="" width="40" height="40"></span><span class="at"><b>Squish</b><small>Video editor</small></span></a>
+  <a class="app" href="https://play.google.com/store/apps/details?id=com.layerbit.still" target="_blank" rel="noopener"><span class="ab" style="background-image:url(assets/apps/still-lg.webp);background-position:50% 50%;background-size:200%"></span><span class="ash"></span><span class="ai"><img src="assets/apps/still-lg.webp" alt="" width="40" height="40"></span><span class="at"><b>Still</b><small>Photo editor</small></span></a>
+  <a class="app" href="https://play.google.com/store/apps/details?id=com.layerbit.stave" target="_blank" rel="noopener"><span class="ab" style="background-image:url(assets/apps/stave-lg.webp);background-position:50% 50%;background-size:190%"></span><span class="ash"></span><span class="ai"><img src="assets/apps/stave-lg.webp" alt="" width="40" height="40"></span><span class="at"><b>Stave</b><small>Audio studio</small></span></a>
+  <a class="app" href="https://play.google.com/store/apps/details?id=com.layerbit.layerlink" target="_blank" rel="noopener"><span class="ab" style="background-image:url(assets/apps/layerlink.svg);background-position:46% 50%;background-size:230%"></span><span class="ash"></span><span class="ai"><img src="assets/apps/layerlink.svg" alt="" width="40" height="40"></span><span class="at"><b>LayerLink</b><small>Screen mirroring</small></span></a>
+  <a class="app" href="https://play.google.com/store/apps/details?id=com.layerbit.penny" target="_blank" rel="noopener"><span class="ab" style="background-image:url(assets/apps/penny-lg.webp);background-position:50% 50%;background-size:200%"></span><span class="ash"></span><span class="ai"><img src="assets/apps/penny-lg.webp" alt="" width="40" height="40"></span><span class="at"><b>Penny</b><small>Budget &amp; expenses</small></span></a>
+  <a class="app" href="https://play.google.com/store/apps/details?id=com.layerbit.iporadar" target="_blank" rel="noopener"><span class="ab" style="background-image:url(assets/apps/iporadar-lg.webp);background-position:62% 40%;background-size:210%"></span><span class="ash"></span><span class="ai"><img src="assets/apps/iporadar-lg.webp" alt="" width="40" height="40"></span><span class="at"><b>IPO Radar</b><small>Indian IPO tracker</small></span></a>
+  <a class="app" href="https://play.google.com/store/apps/details?id=com.kshana.app" target="_blank" rel="noopener"><span class="ab" style="background-image:url(assets/apps/kshana.svg);background-position:50% 50%;background-size:200%"></span><span class="ash"></span><span class="ai"><img src="assets/apps/kshana.svg" alt="" width="40" height="40"></span><span class="at"><b>Kshana</b><small>Your day, plainly</small></span></a>
  </div>
 </div></section>
 
