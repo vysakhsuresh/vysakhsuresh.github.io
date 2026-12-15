@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vysakh Suresh — Websites, Android apps &amp; books</title>
+<meta name="description" content="Software engineer in Dubai. Websites, Android apps and illustrated books I have designed, built and shipped: dotnetmadeeasy, Layerbit, Foolscap, Vishnumaya Temple and more.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vysakh Suresh — Websites, Android apps & books">
+<meta property="og:description" content="Websites, Android apps and illustrated books, designed, built and shipped end to end.">
+<meta property="og:image" content="https://vysakhsuresh.github.io/assets/og.png">
+<meta property="og:url" content="https://vysakhsuresh.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f172a'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='800' font-size='28' fill='white' text-anchor='middle'%3EVS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@700&family=Cinzel:wght@600&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0f172a;--muted:#64748b;--line:#e2e8f0;--soft:#f8fafc;--brand:#0284c7;--radius:22px}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.85);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid rgba(226,232,240,.7)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.mono{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.01em}
+.mono span{width:34px;height:34px;border-radius:10px;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:13px;letter-spacing:.02em}
+nav ul{display:flex;gap:6px;list-style:none}
+nav ul a{font-size:15px;font-weight:600;color:var(--muted);padding:8px 14px;border-radius:999px;transition:.2s}
+nav ul a:hover{color:var(--ink);background:var(--soft)}
+/* hero */
+.hero{padding:96px 0 72px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-40% -10% auto auto;width:720px;height:720px;background:radial-gradient(closest-side,rgba(56,189,248,.18),transparent),radial-gradient(closest-side at 30% 70%,rgba(167,139,250,.16),transparent);z-index:-1}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#0369a1}
+.eyebrow i{width:24px;height:2px;background:#0ea5e9;border-radius:2px}
+h1{font-size:clamp(44px,7vw,84px);line-height:1;font-weight:900;letter-spacing:-.04em;margin-top:18px}
+h1 .g{background:linear-gradient(90deg,#0284c7,#7c3aed 55%,#db2777);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:clamp(18px,2.1vw,21px);color:#475569;max-width:680px;margin-top:24px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
+.chip{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:600;padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;transition:.2s}
+.chip:hover{border-color:#cbd5e1;transform:translateY(-1px);box-shadow:0 6px 16px rgba(15,23,42,.06)}
+.chip b{width:8px;height:8px;border-radius:50%}
+/* sections */
+section{padding:72px 0}
+.alt{background:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+h2{font-size:clamp(30px,4vw,44px);line-height:1.05;font-weight:900;letter-spacing:-.03em;margin-top:10px}
+.head p{color:var(--muted);max-width:560px;margin-top:10px}
+.more{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px;color:var(--brand);padding:10px 16px;border-radius:12px;border:1px solid #bae6fd;background:#f0f9ff;transition:.2s;white-space:nowrap}
+.more:hover{background:#e0f2fe}
+/* websites */
+.sites{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.site{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;transition:.25s}
+.site:hover{transform:translateY(-3px);box-shadow:0 22px 44px rgba(15,23,42,.10);border-color:#cbd5e1}
+.logo{height:180px;display:grid;place-items:center;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#fff,#fbfdff)}
+.body{padding:24px 26px 26px;display:flex;flex-direction:column;flex:1}
+.dom{font-weight:800;font-size:19px;letter-spacing:-.01em}
+.body p{color:#475569;margin-top:8px;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.tags span{font-size:12.5px;font-weight:600;color:#475569;background:var(--soft);border:1px solid var(--line);padding:4px 10px;border-radius:999px}
+.visit{margin-top:20px;display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--ink)}
+.visit svg{transition:.2s}.site:hover .visit svg{transform:translateX(3px)}
+/* logos */
+.l-shot{background-size:cover;background-position:center 35%}
+.l-dn svg{width:330px;max-width:88%;height:auto}
+.l-lb,.l-fs{display:flex;align-items:center;gap:14px;font-family:"Space Grotesk",sans-serif;font-weight:700}
+.l-lb svg{width:52px;height:52px}.l-lb b{font-size:42px}
+.l-fs svg{width:30px;height:44px}.l-fs b{font-size:41px;letter-spacing:-1.3px;color:#101A2B}
+.l-vm{text-align:center;font-family:Cinzel,serif}
+.l-vm .om{font-family:"Tiro Devanagari Hindi",serif;font-size:34px;line-height:1;color:#b8860b;display:flex;align-items:center;justify-content:center;gap:12px}
+.l-vm .om i{width:44px;height:1px;background:linear-gradient(90deg,transparent,#c9a227)}.l-vm .om i:last-child{background:linear-gradient(90deg,#c9a227,transparent)}
+.l-vm b{display:block;font-weight:600;font-size:36px;letter-spacing:.07em;margin-top:8px;background:linear-gradient(90deg,#8a6508,#c9971c 35%,#e0b43a 50%,#c9971c 65%,#8a6508);-webkit-background-clip:text;background-clip:text;color:transparent}
+/* apps */
+.apps{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.app{display:flex;align-items:center;gap:16px;padding:16px;border-radius:18px;background:#fff;border:1px solid var(--line);transition:.25s}
+.app:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(15,23,42,.08);border-color:#cbd5e1}
+.app img{width:64px;height:64px;border-radius:16px;flex:none;box-shadow:0 6px 14px rgba(15,23,42,.14)}
+.app b{display:block;font-size:17px;letter-spacing:-.01em}
+.app small{display:block;color:var(--muted);font-size:14px}
+.app em{display:inline-block;margin-top:6px;font-style:normal;font-size:12px;font-weight:700;color:#15803d}
+/* books */
+.books{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.book{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#fff;transition:.25s}
+.book:hover{transform:translateY(-3px);box-shadow:0 18px 36px rgba(15,23,42,.10)}
+.book .cv{aspect-ratio:1/1;background:linear-gradient(135deg,#fde68a,#f59e0b 50%,#7c2d12)}
+.book .cv img{width:100%;height:100%;object-fit:cover;display:block}
+.book div{padding:14px 16px 16px}
+.book b{display:block;font-size:15.5px;line-height:1.3;letter-spacing:-.01em}
+.book small{color:var(--muted);font-size:13px}
+/* footer */
+footer{padding:44px 0 56px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{font-weight:600;color:var(--ink)}
+@media (max-width:900px){.books{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:760px){.books{grid-template-columns:repeat(2,1fr)}
+ nav ul{display:none}.hero{padding:64px 0 48px}section{padding:56px 0}
+ .sites{grid-template-columns:1fr}.logo{height:150px}
+ .l-lb b{font-size:34px}.l-lb svg{width:44px;height:44px}.l-fs b{font-size:34px}.l-fs svg{width:25px;height:37px}.l-vm b{font-size:28px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+ <a class="mono" href="#top"><span>VS</span>Vysakh Suresh</a>
+ <ul><li><a href="#websites">Websites</a></li><li><a href="#apps">Android apps</a></li><li><a href="#books">Books</a></li></ul>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+ <div class="eyebrow"><i></i>Software engineer · Dubai</div>
+ <h1>Things I've <span class="g">built &amp; shipped.</span></h1>
+ <p class="lead">By day I build and support banking and enterprise systems. On the side I design, build and run websites, Android apps and illustrated books, end to end. Here's all of it in one place.</p>
+ <div class="chips">
+  <a class="chip" href="#websites"><b style="background:#0ea5e9"></b>Websites</a>
+  <a class="chip" href="#apps"><b style="background:#22c55e"></b>Android apps on Google Play</a>
+  <a class="chip" href="#books"><b style="background:#f59e0b"></b>Illustrated books on Google Play Books</a>
+ </div>
+</div></header>
+
+<section id="websites"><div class="wrap">
+ <div class="head"><div><div class="eyebrow"><i></i>Live on the web</div><h2>Websites</h2><p>Fast, static sites with everything running in the browser. Learning, developer tools, PDF tools and culture.</p></div></div>
+ <div class="sites">
+  <a class="site" href="https://dotnetmadeeasy.com" target="_blank" rel="noopener">
+   <div class="logo l-dn"><svg viewBox="0 0 850 200" role="img" aria-label=".NET Made Easy"><circle cx="100" cy="100" r="55" fill="#FFC107"/><text x="170" y="125" font-family="'Segoe UI',Inter,Roboto,Arial,sans-serif" font-size="95" font-weight="800" fill="#000" letter-spacing="-3" textLength="165" lengthAdjust="spacingAndGlyphs">.net</text><text x="350" y="123" font-family="'Segoe UI',Inter,Roboto,Arial,sans-serif" font-size="75" font-weight="400" fill="#606060" textLength="345" lengthAdjust="spacingAndGlyphs">made easy</text><path d="M750 50H720V135H750V120H735V65H750Z" fill="#FFC107"/><path d="M770 50H800V135H770V120H785V65H770Z" fill="#FFC107"/></svg></div>
+   <div class="body"><div class="dom">dotnetmadeeasy.com</div><p>A free, in-depth C# and .NET course: 325 lessons from your first program to runtime internals, with progress tracking and read-aloud audio.</p>
+    <div class="tags"><span>C#</span><span>.NET</span><span>Course</span><span>Interview prep</span></div><span class="visit">Visit site <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+  </a>
+  <a class="site" href="https://layerbit.co.in" target="_blank" rel="noopener">
+   <div class="logo"><div class="l-lb"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><polygon points="32,20 54,28 32,36 10,28" stroke="#0f172a" stroke-width="4" stroke-linejoin="round"/><polyline points="10,38 32,46 54,38" stroke="#0f172a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><polyline points="10,48 32,56 54,48" stroke="#0f172a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="50" y="10" width="10" height="10" rx="2" fill="#00c8e0"/></svg><b>Layerbit</b></div></div>
+   <div class="body"><div class="dom">layerbit.co.in</div><p>Free developer tools that run in your browser: JSON, JWT, regex, SQL, Base64, cron, hashing and more. Nothing you paste ever leaves your machine.</p>
+    <div class="tags"><span>Dev tools</span><span>Privacy-first</span><span>No sign-up</span></div><span class="visit">Visit site <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+  </a>
+  <a class="site" href="https://foolscap.co.in" target="_blank" rel="noopener">
+   <div class="logo"><div class="l-fs"><svg viewBox="24 11 54 78" aria-hidden="true"><path d="M26 31H44V87H26Z" fill="#101A2B"/><path d="M26 31L44 13H76V31ZM30 63L44 49H64V63Z" fill="#FF2D87"/></svg><b>Foolscap</b></div></div>
+   <div class="body"><div class="dom">foolscap.co.in</div><p>PDF tools that can't upload your files. Merge, sign, add digital signatures and more, right in the browser. Free, with no sign-up, limits or watermark.</p>
+    <div class="tags"><span>PDF tools</span><span>Runs locally</span><span>Free</span></div><span class="visit">Visit site <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+  </a>
+  <a class="site" href="https://vishnumayatemple.co.in" target="_blank" rel="noopener">
+   <div class="logo l-shot" style="background-image:url(assets/vishnumaya.jpg)" role="img" aria-label="Vishnumaya temple website"></div>
+   <div class="body"><div class="dom">vishnumayatemple.co.in</div><p>A devotional website for the Vishnumaya temple, with an immersive design, available in Malayalam, Hindi, Tamil and English.</p>
+    <div class="tags"><span>Culture</span><span>4 languages</span><span>Immersive design</span></div><span class="visit">Visit site <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+  </a>
+ </div>
+</div></section>
+
+<section id="apps" class="alt"><div class="wrap">
+ <div class="head"><div><div class="eyebrow"><i></i>Live on Google Play</div><h2>Android apps</h2><p>Published under Layerbit. Editing tools, screen sharing, money and more.</p></div>
+  <a class="more" href="https://play.google.com/store/apps/developer?id=Layerbit" target="_blank" rel="noopener">All apps on Google Play →</a></div>
+ <div class="apps">
+  <a class="app" href="https://play.google.com/store/apps/details?id=com.squish.app" target="_blank" rel="noopener"><img src="assets/apps/squish.webp" alt="" width="64" height="64"><span><b>Squish</b><small>Video editor</small><em>Get it on Google Play</em></span></a>
+  <a class="app" href="https://play.google.com/store/apps/details?id=com.layerbit.still" target="_blank" rel="noopener"><img src="assets/apps/still.webp" alt="" width="64" height="64"><span><b>Still</b><small>Photo editor</small><em>Get it on Google Play</em></span></a>
+  <a class="app" href="https://play.google.com/store/apps/details?id=com.layerbit.stave" target="_blank" rel="noopener"><img src="assets/apps/stave.webp" alt="" width="64" height="64"><span><b>Stave</b><small>Audio studio</small><em>Get it on Google Play</em></span></a>
+  <a class="app" href="https://play.google.com/store/apps/details?id=com.layerbit.layerlink" target="_blank" rel="noopener"><img src="assets/apps/layerlink.svg" alt="" width="64" height="64"><span><b>LayerLink</b><small>Screen mirroring to any browser</small><em>Get it on Google Play</em></span></a>
+  <a class="app" href="https://play.google.com/store/apps/details?id=com.layerbit.penny" target="_blank" rel="noopener"><img src="assets/apps/penny.webp" alt="" width="64" height="64"><span><b>Penny</b><small>Budget &amp; expenses</small><em>Get it on Google Play</em></span></a>
+  <a class="app" href="https://play.google.com/store/apps/details?id=com.layerbit.iporadar" target="_blank" rel="noopener"><img src="assets/apps/iporadar.webp" alt="" width="64" height="64"><span><b>IPO Radar</b><small>Indian IPO tracker</small><em>Get it on Google Play</em></span></a>
+  <a class="app" href="https://play.google.com/store/apps/details?id=com.kshana.app" target="_blank" rel="noopener"><img src="assets/apps/kshana.svg" alt="" width="64" height="64"><span><b>Kshana</b><small>Your day, plainly</small><em>Get it on Google Play</em></span></a>
+ </div>
+</div></section>
+
+<section id="books"><div class="wrap">
+ <div class="head"><div><div class="eyebrow"><i></i>On Google Play Books</div><h2>Illustrated books</h2><p>Picture books of stotrams, Puranic legends and Kerala folklore, written and illustrated as series.</p></div>
+  <a class="more" href="https://play.google.com/store/search?q=Vysakh%20Suresh&amp;c=books" target="_blank" rel="noopener">All books on Google Play →</a></div>
+ <div class="books" id="bookgrid"></div>
+</div></section>
+
+<footer><div class="wrap">
+ <span>© 2026 Vysakh Suresh</span>
+ <span><a href="https://github.com/vysakhsuresh" target="_blank" rel="noopener">GitHub</a></span>
+</div></footer>
+
+<script>
+const S="https://play.google.com/store/books/series?id=",I="https://play-lh.googleusercontent.com/pbsesb/";
+const series=[
+["Tales of Shiva","NyJ8HQAAABBKPM","AGoghm-4fQie5q0sphjhBmnxc_RnR8MyDnkYz1DsCrevx5VSACTzXNaG74_7WUupBH2KxK6i4fyXVGJ6e5epfjKMQdoWFI0"],
+["Hymns of Shiva","ZIB7HQAAABAenM","AGoghm9gY-N54rlhz6hO5m0bz_aLCiaSrAH_-9wdmkPPiy7ID3pZolPoLXKaukLxi6DiyBOk0lOrohMddAaFnsR0el-vdwoJ"],
+["Tales from the Mahabharata","OSJ8HQAAABBEPM","AGoghm9gWrX2V2Mg2qLQ1VjYwF_bw6rsoiafat6b7A77ZipczQqED8wkbox1Ad6edx9fnqZG5nEr75WKU9inEMjbo0wzYQ"],
+["Tales from the Ramayana","OiJ8HQAAABBHPM","AGoghm9gxwjenFxWQHCqw3chbRSESkXmyNKjodt7FCi8l6w3LCCwlvFkGqG4RlpcWKk9ZwzIqQBG29_eJboIlDbWobmGLA"],
+["Tales from the Puranas","OyJ8HQAAABBGPM","AGoghm9ARSecv2gmZpsdUYR3mp2ry_fxGyVlVRWqW5Dw1Az7eDzdErB2TJ5ehT607yPnCkzMFv4eNlpkFpD3E504Uq5qVQ"],
+["Tales of the Goddess","O_N8HQAAABBG7M","AGoghm_w1We8HeDxexDat3c1pqlpxLAA_t6_Jv187xS0D1gOqjtpjJBsLiJmRHSFKzowOlXhXKqQnfIrQFxo87KO_oG9EA"],
+["Legends of Kerala","PiJ8HQAAABBDPM","AGoghm_8DuX4Gi4HTrwS9Z08T8Pwctaw2OXtgNHzfRM_R8j0u3FGETPW2RJWFQob1Sgw8ychI_SasegKBgdhZDI0YbY9k68"],
+["Kerala Folk Horror","TVN8HQAAABAwTM","AGoghm8K9RlQyh2hzV_cqKTRBEsQRR31h7g0EWu9a7CCF84J2vrd6tUdumAA5dYPkerBUSxokEftSnvZlXaR27rZbx13Sw"],
+["Hanuman Stories","2vN8HQAAABCn7M","AGoghm-2Cogr5zy7MRuRmO6WMcIcglmR5euUUsd5-yaME6bF9hRCiDeClMuV5NJuOxUeELfnWzhoV_E0Nq14VFVOEsX0MSbi"],
+["Stories of the Sages","2fN8HQAAABCk7M","AGoghm_QwNGcshDU0fv8s-hi7VXX0Lr47hXQU36kX5fpVz9q9R6tF8lYo_4I9L9lugdUZOPdfNL-ZbNxq7Gm1QuY00JwfWY"],
+["Tales from the Vedas and Upanishads","Dep8HQAAABBw9M","AGoghm96U-AA4bREL6DPQ6XUjsDRPjeu1lCVjDPDs4TrUPtXFyPPqCFscaZjkmifw_VzjXFPvjttqRm7DhBcrPHF3LrCLGe0"],
+["Stories from the Garuda Purana","ZYB7HQAAABAfnM","AGoghm-F-z2kAJy5l7LSxWd-56p2w3qDKUN4_noBLwf5dVY6y3YkpGwSVHURykn4E9BwbUY9--Y_beHlixkuzwOJfBzOpA"]];
+document.getElementById('bookgrid').innerHTML=series.map(([n,id,img])=>`<a class="book" href="${S}${id}" target="_blank" rel="noopener"><div class="cv"><img src="${I}${img}=s512-rw" alt="${n} book covers" loading="lazy" onerror="this.remove()"></div><div><b>${n}</b><small>eBook series</small></div></a>`).join('');
+</script>
+</body>
+</html>
