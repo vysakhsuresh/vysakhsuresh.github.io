@@ -76,6 +76,7 @@ h2{font-size:clamp(28px,3.6vw,40px);line-height:1.08;font-weight:900;letter-spac
 .job ul{margin-top:14px;padding-left:20px;color:var(--body)}
 .job li{margin:7px 0}
 .job li::marker{color:var(--teal2)}
+.note svg{flex:0 0 20px;width:20px;height:20px;color:#b45309;margin-top:1px}
 .note{margin-top:14px;display:flex;gap:10px;align-items:flex-start;background:#fffbeb;border:1px solid #fde68a;border-radius:12px;padding:12px 14px;font-size:15px;color:#78350f}
 /* systems */
 .sys{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
@@ -101,10 +102,13 @@ h2{font-size:clamp(28px,3.6vw,40px);line-height:1.08;font-weight:900;letter-spac
 .li.hl .ic{background:var(--teal);color:#fff}
 /* beyond */
 .beyond{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.bc{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:18px;padding:22px;background:#fff;transition:.25s}
+.bc{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff;transition:.25s}
+.shot{aspect-ratio:1200/627;overflow:hidden;border-bottom:1px solid var(--line);background:var(--soft)}
+.shot img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
+.bc:hover .shot img{transform:scale(1.04)}
+.bb{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
 .bc:hover{transform:translateY(-3px);box-shadow:0 18px 36px rgba(15,23,42,.08);border-color:#cbd5e1}
-.bc .em{font-size:26px}
-.bc h3{font-size:18px;font-weight:800;margin-top:10px}
+.bc h3{font-size:18px;font-weight:800}
 .bc p{font-size:15px;color:var(--muted);margin-top:4px;flex:1}
 .bc .go{margin-top:14px;font-weight:700;color:var(--teal);font-size:15px}
 /* closing */
@@ -189,7 +193,7 @@ footer a{font-weight:600}footer a:hover{color:var(--ink)}
         <li>Train the bank's technical staff and deliver department-specific reports and alerts with the bank's IT team.</li>
         <li>Lead regular cross-department meetings to review recurring issues and drive them to resolution.</li>
       </ul>
-      <div class="note">★ Recognised by Wio Bank's Senior Operations Manager (Dec 2024) for consistent availability, support and on-time delivery of upgrades and fixes.</div>
+      <div class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 7 5-3 5 3-1.5-7"/></svg><span>Recognised by Wio Bank's Senior Operations Manager (Dec 2024) for consistent availability, support and on-time delivery of upgrades and fixes.</span></div>
     </article>
     <article class="job">
       <div class="jh"><div class="jt">Senior Software Engineer</div><div class="jd">Aug 2015 – 2024</div></div>
@@ -204,7 +208,7 @@ footer a{font-weight:600}footer a:hover{color:var(--ink)}
         <li>Tested and certified web, desktop, Android, iOS and SAP releases before go-live.</li>
         <li>Handled business analysis, requirement specs, user and technical manuals, training and day-to-day support.</li>
       </ul>
-      <div class="note">★ Certificate of Appreciation from the CEO and Deputy CEO for the Oman warehouse management rollout.</div>
+      <div class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 7 5-3 5 3-1.5-7"/></svg><span>Certificate of Appreciation from the CEO and Deputy CEO for the Oman warehouse management rollout.</span></div>
     </article>
     <article class="job">
       <div class="jh"><div class="jt">Systems Engineer</div><div class="jd">Jan 2012 – Jul 2015</div></div>
@@ -269,11 +273,11 @@ footer a{font-weight:600}footer a:hover{color:var(--ink)}
 </div></section>
 
 <section id="beyond"><div class="wrap">
-  <div class="head"><div class="eyebrow">Beyond work</div><h2>Things I build and teach</h2><p>Outside my day job, I make free tools and teach IT in simple language.</p></div>
+  <div class="head"><div class="eyebrow">Beyond work</div><h2>Things I build and teach</h2><p>Outside my day job, I build free websites and Android apps, and teach IT in simple language.</p></div>
   <div class="beyond">
-    <a class="bc" href="/"><div class="em">🌐</div><h3>Websites, apps &amp; books</h3><p>Free browser tools including Layerbit, Android apps on Google Play, and illustrated books.</p><div class="go">See them all →</div></a>
-    <a class="bc" href="https://www.youtube.com/@ITMadeSimpleTV" target="_blank" rel="noopener"><div class="em">🎓</div><h3>IT Made Simple</h3><p>Story-based tutorials on IT certifications, in simple English, with exam tips and quizzes.</p><div class="go">Watch on YouTube →</div></a>
-    <a class="bc" href="https://layerbit.co.in" target="_blank" rel="noopener"><div class="em">🧰</div><h3>Layerbit</h3><p>A fast, serverless web app of developer tools, built with JavaScript and Firebase.</p><div class="go">Visit layerbit.co.in →</div></a>
+    <a class="bc" href="/"><div class="shot"><img src="/assets/og.png" alt="Websites: .NET Made Easy, Layerbit, Foolscap and Vishnumaya Temple" loading="lazy"></div><div class="bb"><h3>Websites</h3><p>Free tools that run in your browser: .NET Made Easy, Layerbit developer tools, Foolscap PDF tools and more.</p><div class="go">See the websites →</div></div></a>
+    <a class="bc" href="https://play.google.com/store/apps/developer?id=Layerbit" target="_blank" rel="noopener"><div class="shot"><img src="/assets/apps-card.jpg" alt="Android apps: Squish, Penny, LayerLink, Kshana, Still, Stave and IPO Radar" loading="lazy"></div><div class="bb"><h3>Android apps</h3><p>Apps for video, photo and audio editing, screen mirroring, budgeting and IPO tracking.</p><div class="go">View on Google Play →</div></div></a>
+    <a class="bc" href="https://www.youtube.com/@ITMadeSimpleTV" target="_blank" rel="noopener"><div class="shot"><img src="/assets/itms-card.jpg" alt="IT Made Simple: ITIL v5 and AZ-900 courses" loading="lazy"></div><div class="bb"><h3>IT Made Simple</h3><p>Story-based IT certification courses in simple English, with exam tips and quizzes.</p><div class="go">Watch on YouTube →</div></div></a>
   </div>
 </div></section>
 
